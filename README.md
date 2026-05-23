@@ -1,2 +1,2 @@
 # Gussing-Game-FD
-I have created this code from scratch with the help of MIMO which is a platform to learn full stack developer and other programming languages. 
+Developed an interactive number guessing game that generates a random number between 1 and 100 and allows users a limited number of attempts to guess correctly. Implemented conditional logic, loops, random number generation, and user input validation to provide dynamic feedback and display results based on player performance.
